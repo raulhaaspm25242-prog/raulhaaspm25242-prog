@@ -1,16 +1,15 @@
-## Hi there 👋
+# ¡Hola! soy Raul Haas 👋
 
-<!--
-**raulhaaspm25242-prog/raulhaaspm25242-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👽 Sobre mí
 
-Here are some ideas to get you started:
+- 🏫 Actualmente estoy estudiando en el Colegio de Estudios Científicos y Tecnológicos del Estado de Campeche Plantel Pomuch en la especialidad
+de Programación.
+- 📚 Estoy aprendiendo a programar en el lenguaje de Python y a utilizar  la terminal en Linux Mint.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔨🎒 Herramientas en mi mochila
+- **Sistemas:** Linux mint
+- **Control de versiones:** Git y GitHub
+- **Aprendiendo ahora:** Lógica de programación
+
+---
+*"Mi trabajo en una sola línea: deprimente"*
