@@ -1,6 +1,6 @@
 # ¡Hola! soy Raul Haas 👋
 
-### 😸 Sobre mí
+### 😎 Sobre mí
 
 - 🏫 Actualmente estoy estudiando en el Colegio de Estudios Científicos y Tecnológicos del Estado de Campeche Plantel Pomuch en la especialidad
 de Programación.
